@@ -14,7 +14,6 @@ build/
 .next/
 
 # Composer
-composer.lock
 vendor/
 
 # eslint
@@ -34,7 +33,6 @@ vendor/
 .npm/
 node_modules/
 npm-debug.log*
-package-lock.json
 
 # PHPUnit
 .phpunit.result.cache
